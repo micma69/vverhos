@@ -1,0 +1,23 @@
+Description of the app
+
+- it's a file storage and management system
+
+- partial cloud based
+
+- there is a local and cloud sections. Each account in the beginning would be asked to decide proportions of the local and cloud storage from a 10 TB storage. The question would also be summoned if you make a partition. 
+
+- users can partition different cloud sections (called cumulus), each of these partitions also can be accessed through more than one devices. each partition is independent to each other. This is especially excellent for companies with specialization of roles. Each partition can be partitioned further. Roles could also be customized, some could have authority above others. Mother doesn't have to be one (if you decide to make the top level is a council instead of single chairman), but each mother in a council mode would have an equal power and storage size albeit different proportion of local and cloud parts. 
+
+- to transfer files from local to cloud or to other local and other cloud and vice versa, is possible, as long as it's permitted. 
+
+- automatic mode (priority on local) : there is two types of file and data arrangement, manual / custom and 3/4 automatic. In 3/4 automatic, files are arranged in accordance to either their size or their date of modify
+
+- in both storages, there are vaults which only accessible by password (preferably biometric).
+
+- the deletion of files wouldn't leave any trace (anti-autopsy protection, which means this tool must be hard-connected with the lower system (?))
+
+
+
+- 
+
+- 
