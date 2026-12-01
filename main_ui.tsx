@@ -1,9 +1,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import main from './directory/ui'; 
+import Main from './directory/ui';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <main />
+    <Main />
   </React.StrictMode>
 );

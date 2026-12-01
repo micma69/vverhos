@@ -1,3 +1,10 @@
-function main() {}
+import { Troll_button } from "../components/buttons";
 
-export default main() 
+export default function Main() {
+  return (
+    <div> 
+        <h1> VVERHOS </h1>
+        <Troll_button />
+    </div>
+  );
+}
