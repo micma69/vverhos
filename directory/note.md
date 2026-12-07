@@ -1,7 +1,9 @@
 the custom will allow users to arrange the files and folders on their own
 with just cursor / touch to arrange their positions just like how people arrange slide order in ppt
+
 it also provide a service of starred / pinned, you can't place unpinned above a pinned, but you...
 ...can move one above the other pinned ones
+
 it also provide a service of shadowed, in which all shadowed data will be placed below the bottomest non shadowed ones
 
 it also provide a service of searching files with parameters like criteria and exceptions
