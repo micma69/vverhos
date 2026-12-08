@@ -1,11 +1,6 @@
 D E V E L O P M E N T     M A N U A L
 
 
-
-
-
-(Common Language Section)
-
 1. UNAUTHENTICATED
 
 After installation and before a success sign-up or sign-in, no user is detected.
